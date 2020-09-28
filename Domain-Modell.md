@@ -2,18 +2,22 @@
 
 - title (String)
 - organizer (Array of user IDs which are creating the workshop)
-- 
+- daterows[]
+- description (markdown)
+- thumbnail (URL of image)
+- categories (array of categories)
+- ratings[] 
 
 ## daterow
 
 - price
 - dates[] 
-- private-location
-- public-location
-- min-participants
-- max-participants
+- privateLocation
+- publicLocation
+- minParticipants
+- maxParticipants
 
 ## date
 
-- start-time (in millis)
-- end-time (in millis)
+- startTime (in millis)
+- endTime (in millis)
