@@ -1,3 +1,11 @@
+## user
+
+- name
+- email
+- profilePicture
+- birthYear
+- occupation
+
 ## workshop
 
 - title (String)
