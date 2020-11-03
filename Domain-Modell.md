@@ -9,7 +9,7 @@
 ## workshop
 
 - title (String)
-- sub-title (String)
+- subTitle (String)
 - organizer (Array of user IDs which are creating the workshop)
 - daterows[]
 - description (String, Markdown)
@@ -36,24 +36,24 @@
 
 - paypal stuff (tbd)
 - price (in Euro)
-- ws-id
-- event-id
+- ws
+- event
 - participants (number of tickets bought)
 - user (user id of buyer)
 
 ## user
 
-- full-name
+- name (String of full name)
 - birthday (in the format YYYY-MM-DD eg 1997-07-16)
 - occupation (ToDo: list possible content)
-- profile-image (URL of an image in cloud storage)
+- profileImage (URL of an image in cloud storage)
 
 ## rating
 
 - content (natural number [1, 5])
-- composition
+- composition 
 - clarity
 - expertise
-- goal-achievement
+- goalAchievement
 - text
 - author (user id)
