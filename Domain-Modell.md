@@ -40,9 +40,15 @@
 - paypal stuff (tbd)
 - price (in Euro)
 - ws
-- event
+- event (id)
 - participants (number of tickets bought)
 - user (user id of buyer)
+
+## tickets
+
+- name
+- email
+- booking (id)
 
 ## rating
 
